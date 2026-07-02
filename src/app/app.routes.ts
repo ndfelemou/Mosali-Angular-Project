@@ -5,7 +5,7 @@ import { AuthService } from './services/auth/auth-service';
 export const routes: Routes = [
   {
     path: 'employees',
-    title: 'Mosali - Employés',
+    title: 'Mosali - Mes Employés',
     loadComponent: () => import('./ui/home/home'),
     canActivate: [() => inject(AuthService).isLoggin],
   },

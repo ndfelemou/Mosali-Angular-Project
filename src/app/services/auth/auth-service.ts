@@ -1,8 +1,8 @@
 import { inject, Injectable } from '@angular/core';
 import { Router } from '@angular/router';
 
-interface authData {
-  name?: string;
+export interface authDataInterface {
+  name: string;
   email: string;
   password: string;
 }
@@ -12,7 +12,7 @@ interface authData {
 })
 export class AuthService {
   private router = inject(Router);
-  private authData!: authData;
+  private authData!: authDataInterface;
 
   //
   isLoggin = () => {
@@ -25,18 +25,16 @@ export class AuthService {
   };
 
   //
-  login = (payload: authData) => {
+  login = (payload: authDataInterface) => {
     this.authData = payload;
     console.log('login payload', this.authData);
-    localStorage.setItem('login', JSON.stringify(this.authData));
-    localStorage.setItem('logged', 'logged');
+    localStorage.setItem('user', JSON.stringify(this.authData));
+    localStorage.setItem('logged', 'true');
   };
 
-  //
-  register = (payload: authData) => {
-    this.authData = payload;
-    console.log('register payload', this.authData);
-    localStorage.setItem('register', JSON.stringify(this.authData));
-    localStorage.setItem('logged', 'logged');
-  };
+  // l
+  logout = () => {
+    localStorage.removeItem('logged');
+    localStorage.removeItem('user');
+  }
 }
