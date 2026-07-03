@@ -1,0 +1,58 @@
+$primary: #8a2be2;
+$danger: #ff0000e1;
+$gray: #ccc;
+
+.form-container {
+  max-width: 720px;
+  margin: auto;
+
+  input,
+  select {
+    width: 100%;
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    border-radius: 6px;
+    outline: none;
+    border: 0.5px solid $gray;
+  }
+
+  .section-title {
+    margin-bottom: 0;
+    text-decoration: underline;
+    color: $primary;
+  }
+
+  .grid-2{
+    display: flex;
+    grid-column: calc(2);
+    gap:10px;
+  }
+
+  .hobby-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    input {
+      width: 80%;
+    }
+
+    .remove-hobby-btn {
+      background: $danger;
+      font-weight: 500;
+    }
+  }
+
+  .btn-group {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+    margin-bottom: 10px;
+
+    .reset-btn {
+      background: $danger;
+    }
+  }
+}

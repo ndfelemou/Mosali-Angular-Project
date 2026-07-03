@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { TemplateDrivenFormComponent } from './template-driven-form/template-driven-form.component';
+import { ReactiveFormComponent } from './reactive-form/reactive-form.component';
 
 @Component({
   selector: 'app-add-employee',
-  imports: [RouterLink, TemplateDrivenFormComponent],
+  imports: [RouterLink, ReactiveFormComponent],
   templateUrl: './add-employee.html',
   styleUrl: './add-employee.scss',
 })
