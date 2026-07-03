@@ -1,0 +1,29 @@
+.form-container {
+  max-width: 720px;
+  margin: auto;
+
+  input,
+  textarea {
+    width: 100%;
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    outline: none;
+  }
+
+  .invalid-form-btn {
+    background: gray;
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  input:user-valid,
+  textarea:user-valid {
+    border: 0.5px solid green;
+  }
+
+  input:user-invalid,
+  textarea:user-invalid {
+    border: 0.5px solid red;
+  }
+}
