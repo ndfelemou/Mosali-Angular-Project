@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Router } from '@angular/router';
-import { AuthService } from '../../services/auth/auth-service';
+import { AuthService } from '../../core/services/auth-service';
 
 @Component({
   selector: 'app-toolbar',
@@ -9,9 +9,8 @@ import { AuthService } from '../../services/auth/auth-service';
   styleUrl: './toolbar.scss',
 })
 export class Toolbar {
-  private router = inject(Router);
   private authService: AuthService = inject(AuthService);
-
+  private router = inject(Router);
   //
   onLoggOut() {
     this.authService.logout();

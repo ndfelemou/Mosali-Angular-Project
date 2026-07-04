@@ -17,16 +17,21 @@ $gray: #ccc;
     border: 0.5px solid $gray;
   }
 
+  .form-error {
+    color: $danger;
+    font-size: 12px;
+  }
+
   .section-title {
     margin-bottom: 0;
     text-decoration: underline;
     color: $primary;
   }
 
-  .grid-2{
-    display: flex;
-    grid-column: calc(2);
-    gap:10px;
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
   }
 
   .hobby-container {
@@ -36,6 +41,10 @@ $gray: #ccc;
 
     input {
       width: 80%;
+    }
+
+    span {
+      width: 15%;
     }
 
     .remove-hobby-btn {
