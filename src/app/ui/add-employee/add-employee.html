@@ -1,8 +1,4 @@
-<header class="toolbar navigation-back">
-  <button routerLink="/">
-    <i class="bi bi-arrow-left-circle-fill"></i>
-  </button>
-  <h2>Nouveau employé</h2>
-</header>
-
+<app-navigation-back-toolbar
+  [toolbarTitle]="fullName === undefined ? 'Nouveau Employée' : 'Modifier - ' + fullName.toUpperCase()"
+/>
 <app-reactive-form />

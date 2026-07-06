@@ -5,4 +5,17 @@
       <i class="bi bi-plus-circle-fill"></i> Nouveau employé
     </button>
   </header>
+
+  <div class="employees-container">
+    @for (employee of employees; track $index) {
+      <a class="employee-card" [routerLink]="'/employee/' + $index">
+        <app-employee-info [employee]="employee" />
+      </a>
+    } @empty {
+      <p class="empty-employee-card">
+        Oups ! Vous n'avez pas encore d'employée a afficher <br />
+        Commencer par ajouter un employée
+      </p>
+    }
+  </div>
 </main>

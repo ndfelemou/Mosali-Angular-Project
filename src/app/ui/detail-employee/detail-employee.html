@@ -1,1 +1,16 @@
-<p>detail-employee works!</p>
+<app-navigation-back-toolbar [toolbarTitle]="employee ? employee.fullName.toUpperCase() : ''" />
+
+<div class="employee-container">
+  <app-employee-info [employee]="employee" />
+
+  <hr />
+
+  <div class="actions">
+    <button (click)="onEditEmployee(id(), employee)" class="btn-success">
+      <i class="bi bi-pencil-fill"></i> Modifier
+    </button>
+    <button (click)="onDeleteEmployee(id())" class="btn-danger">
+      <i class="bi bi-trash"></i> Supprimer
+    </button>
+  </div>
+</div>

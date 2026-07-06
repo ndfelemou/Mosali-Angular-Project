@@ -1,0 +1,13 @@
+<div>
+  <h4>{{ employee().fullName }}</h4>
+  <h5>{{ employee().email }} - {{ employee().phone }} - Genre : {{ employee().sexe == 'M' ? "Masculin" : "Feminin" }}</h5>
+  <p>
+    Adresse : {{ employee().address.street }} - {{ employee().address.city }}/{{
+      employee().address.state
+    }}/{{ employee().address.country }}
+  </p>
+
+  @for (hobby of employee().hobbies; track $index) {
+    <p>Loisir N° {{ $index + 1 }} : {{ hobby }}</p>
+  }
+</div>
